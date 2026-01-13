@@ -1,0 +1,30 @@
+{
+  "colors": [
+    { "color": "#FF0000" },
+    { "color": "#FF00FF" },
+    { "color": "#0000FF" },
+    { "color": "#00FFFF" },
+    { "color": "#00FF00" },
+    { "color": "#FFFF00" },
+    { "color": "#FF9900" },
+    { "color": "#000000" },
+
+    { "color": "#C0392B" },
+    { "color": "#8E44AD" },
+    { "color": "#2980B9" },
+    { "color": "#16A085" },
+    { "color": "#239B56" },
+    { "color": "#D4AC0D" },
+    { "color": "#D35400" },
+    { "color": "#BDC3C7" },
+
+    { "color": "#E74C3C" },
+    { "color": "#9B59B6" },
+    { "color": "#3498DB" },
+    { "color": "#1ABC9C" },
+    { "color": "#2ECC71" },
+    { "color": "#F1C40F" },
+    { "color": "#E67E22" },
+    { "color": "#FFFFFF" }
+  ]
+}
